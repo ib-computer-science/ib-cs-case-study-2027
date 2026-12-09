@@ -51,10 +51,6 @@ predefined objective or style. Inputs can be:
 - Useful for: exploratory/abstract creativity, novel unexpected visuals, and
   generating synthetic training datasets for other AI models.
 
-Exam angle: be ready to classify a described scenario as conditional vs
-unconditional, and pick the right conditional sub-type (class label vs
-image-to-image).
-
 ## Diffusion models (SL + HL) [📄](notes/diffusion-models.md)
 
 - Generate images via an iterative [denoising](notes/glossary.md#denoising-appendix-only) process.
@@ -72,10 +68,6 @@ image-to-image).
 - Modern diffusion models formalize this with the [denoising diffusion probabilistic model (DDPM)](notes/glossary.md#denoising-diffusion-probabilistic-model-ddpm): a
   formal model of gradually adding noise (training) and gradually removing it
   (generation).
-
-Exam angle: explain why diffusion models need many sequential steps, and
-what that costs computationally; explain the role of the training dataset in
-determining output content.
 
 ## Generative adversarial networks — GANs (HL only, lines 48–59) [📄](notes/gan-mechanics.md)
 
@@ -97,10 +89,6 @@ Two neural networks trained against each other:
   face). Various mitigation techniques exist for this.
 
 See [Figure 2 in notes/diagrams.md](notes/diagrams.md#figure-2--gan-architecture) for the redrawn architecture diagram.
-
-Exam angle: explain the adversarial training loop in your own words;
-define and explain the consequence of mode collapse; this is a classic
-"describe how X works" / "explain a problem with X" pairing.
 
 ## Hybrid models (HL only, lines 60–75) [📄](notes/hybrid-models.md)
 

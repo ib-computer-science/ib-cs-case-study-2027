@@ -67,6 +67,12 @@ The basic design can be adapted. Details and sources are in the
   one of its central HL challenges — mode collapse is what that balance
   failing looks like in practice.
 
+## Exam angle
+
+Explain the adversarial training loop in your own words; define and
+explain the consequence of mode collapse — a classic "describe how X
+works" / "explain a problem with X" pairing.
+
 ## See also
 
 - [Challenge: balancing GAN training](challenge-gan-balance.md) — the

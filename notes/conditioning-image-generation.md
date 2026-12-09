@@ -45,6 +45,12 @@ one:
   mascot (character consistency) rendered into a specific scene layout
   (image-to-image translation).
 
+## Exam angle
+
+Be ready to classify a described scenario as conditional vs unconditional,
+and pick the right conditional sub-type (class label vs. text prompt vs.
+image-to-image).
+
 ## See also
 
 - [Segmentation maps](segmentation-maps.md) — a concrete worked example of

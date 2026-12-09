@@ -44,6 +44,12 @@ flowchart LR
   computationally expensive — the booklet names this as a central
   engineering trade-off, not a minor detail.
 
+## Exam angle
+
+Explain why diffusion models need many sequential steps, and what that
+costs computationally; explain the role of the training dataset in
+determining output content.
+
 ## See also
 
 - [Convolutional neural networks (CNN)](convolutional-neural-networks.md) — the denoiser itself
