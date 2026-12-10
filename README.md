@@ -25,7 +25,7 @@ This page has three parts: a quick orientation (this section plus the
 two reference tables — the [topic map](#topic-map) and
 [revision and exam tools](#revision-and-exam-tools) — at the very end.
 
-| You see | It leads to |
+| You see | Meaning |
 |---|---|
 | A linked term in the summary | That term's definition in the [glossary](notes/glossary.md) |
 | 📄 after a heading or term | A one-page concept deep dive, or an essay challenge page |
