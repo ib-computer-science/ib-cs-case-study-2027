@@ -262,16 +262,19 @@ rolling out to all four pages:
 - `README.md` — the repo's front page *is* the section-by-section case
   study summary (tagged SL/HL), not just an index. Keep it that way: when a
   case-study section changes, edit it here, not in a separate summary file.
-  Above the summary sits a navigation layer, added at the user's request
-  (2026-12-09): "Start here" (legend + study path), "Mind map" (a mermaid
-  `flowchart TB` tree — top-down so the seven topics sit side by side;
-  `LR` rendered ~1,900px tall — HL nodes styled orange — deliberately *not*
-  mermaid's `mindmap` type: GitHub showed "Unable to render rich display"
-  for it, while flowcharts render reliably), "Topic map" (table: summary section → level → concept pages
-  → challenge page → figures) and "Revision and exam tools" (table of the
-  glossary/diagrams/exam-prep/practice pages). When a page is added,
-  renamed or removed in `notes/`, update the relevant nav table (and the
-  mind map if it adds a topic) in the same commit.
+  The summary is bracketed by a navigation layer, added at the user's
+  request (2026-12-09): "Start here" (legend + study path) and "Mind map"
+  (a mermaid `flowchart TB` tree — top-down so the seven topics sit side
+  by side; `LR` rendered ~1,900px tall — HL nodes styled orange —
+  deliberately *not* mermaid's `mindmap` type: GitHub showed "Unable to
+  render rich display" for it, while flowcharts render reliably) sit
+  *above* the summary; "Topic map" (table: summary section → level →
+  concept pages → challenge page → figures) and "Revision and exam tools"
+  (table of the glossary/diagrams/exam-prep/practice pages) sit *below*
+  it, after "Challenges faced" (moved there 2026-12-10 — reference tables
+  belong after the content they index, not before it). When a page is
+  added, renamed or removed in `notes/`, update the relevant nav table
+  (and the mind map if it adds a topic) in the same commit.
 - `notes/` — supporting study material that isn't the summary itself:
   `glossary.md`, `diagrams.md`, `exam-prep.md`, plus topic-named
   one-page deep dives on individual concepts (e.g. `segmentation-maps.md`)

@@ -19,9 +19,11 @@ digital media. They compare
 
 ## Start here
 
-This page has two halves: a map of the whole repo (the next four
-sections), then the case-study summary itself, from
-[Level notes](#level-notes) down.
+This page has three parts: a quick orientation (this section plus the
+[mind map](#mind-map)), the case-study summary itself from
+[Level notes](#level-notes) down, then two reference tables — the
+[topic map](#topic-map) and [revision and exam tools](#revision-and-exam-tools)
+— at the very end.
 
 | You see | It leads to |
 |---|---|
@@ -76,32 +78,6 @@ flowchart TB
     classDef hl fill:#fde2c8,stroke:#c46a1a,color:#000
     class GAN,GANd,HY,HYd hl
 ```
-
-## Topic map
-
-Every summary section, with the pages that go deeper on it.
-
-| Summary section | Level | Concept pages 📄 | Essay challenge page | Also see |
-|---|---|---|---|---|
-| [Image generation techniques](#image-generation-techniques-) | SL + HL | [Conditioning image generation](notes/conditioning-image-generation.md), [Segmentation maps](notes/segmentation-maps.md) | — | [Conditional vs. unconditional chart](notes/diagrams.md#conditional-vs-unconditional-generation-quick-reference) |
-| [Diffusion models](#diffusion-models-sl--hl-) | SL + HL | [Diffusion models](notes/diffusion-models.md), [Convolutional neural networks](notes/convolutional-neural-networks.md) | [Diffusion cost](notes/challenge-diffusion-cost.md) | [Figure 1](notes/diagrams.md#figure-1--diffusion-model-denoising-process) |
-| [GANs](#generative-adversarial-networks--gans-hl-only-lines-4859-) | HL only | [GAN mechanics](notes/gan-mechanics.md) | [GAN balance](notes/challenge-gan-balance.md) | [Figure 2](notes/diagrams.md#figure-2--gan-architecture) |
-| [Hybrid models](#hybrid-models-hl-only-lines-6075-) (VAEs, flow-based) | HL only | [Hybrid models](notes/hybrid-models.md), [Latent space](notes/latent-space.md) | [Hybrid trade-offs](notes/challenge-hybrid-tradeoffs.md) | [Model comparison table](notes/diagrams.md#model-comparison-revision-table) |
-| [Evaluating generative AI models](#evaluating-generative-ai-models) | SL + HL | [Ethics and training](notes/ethics-and-training.md) (training stability), [Conditioning image generation](notes/conditioning-image-generation.md) (consistency) | — | [Model comparison table](notes/diagrams.md#model-comparison-revision-table) |
-| [Ethical and legal considerations](#ethical-and-legal-considerations-) | SL + HL | [Ethics and training](notes/ethics-and-training.md) | [Dataset ethics](notes/challenge-dataset-ethics.md) | — |
-| [Challenges faced](#challenges-faced-as-framed-by-the-booklet) | SL + HL (first two), HL only (last two) | — | All four pages above | [Essay technique](notes/exam-prep.md#long-essay-questions-6-marks-sl--12-marks-hl) |
-
-## Revision and exam tools
-
-| Page | What's in it | When to use it |
-|---|---|---|
-| [Glossary](notes/glossary.md) | Every case-study term, SL + HL first, then HL only | Any time you meet an unfamiliar word |
-| [Diagrams](notes/diagrams.md) | Redrawn booklet figures, a five-model comparison table, a conditional vs. unconditional chart | Learning the models; drawing a diagram in an answer |
-| [Exam prep](notes/exam-prep.md) | How Paper 1 uses the case study, command terms, essay technique, cause→effect chains, self-test checklist | Before starting practice |
-| [Essay evidence cheat sheet](notes/essay-evidence-cheat-sheet.md) | Every figure and named study from the four challenge pages, with what each proves | Final essay revision |
-| [Worked essay answers](notes/worked-essay-answers.md) | One model 6- or 12-mark answer per challenge, split by mark allocation | After drafting your own answer |
-| [Practice questions](notes/practice-questions.md) | Short questions (SL + HL, HL only) and essay questions | Attempt cold, under time |
-| [Practice mark scheme](notes/practice-mark-scheme.md) | Marking points for the practice questions | Only after attempting them |
 
 ## Level notes
 
@@ -257,3 +233,29 @@ HL only:
 
 These four bullets are effectively the examiners' hint list for likely
 essay/short-answer themes — see [notes/exam-prep.md](notes/exam-prep.md).
+
+## Topic map
+
+Every summary section, with the pages that go deeper on it.
+
+| Summary section | Level | Concept pages 📄 | Essay challenge page | Also see |
+|---|---|---|---|---|
+| [Image generation techniques](#image-generation-techniques-) | SL + HL | [Conditioning image generation](notes/conditioning-image-generation.md), [Segmentation maps](notes/segmentation-maps.md) | — | [Conditional vs. unconditional chart](notes/diagrams.md#conditional-vs-unconditional-generation-quick-reference) |
+| [Diffusion models](#diffusion-models-sl--hl-) | SL + HL | [Diffusion models](notes/diffusion-models.md), [Convolutional neural networks](notes/convolutional-neural-networks.md) | [Diffusion cost](notes/challenge-diffusion-cost.md) | [Figure 1](notes/diagrams.md#figure-1--diffusion-model-denoising-process) |
+| [GANs](#generative-adversarial-networks--gans-hl-only-lines-4859-) | HL only | [GAN mechanics](notes/gan-mechanics.md) | [GAN balance](notes/challenge-gan-balance.md) | [Figure 2](notes/diagrams.md#figure-2--gan-architecture) |
+| [Hybrid models](#hybrid-models-hl-only-lines-6075-) (VAEs, flow-based) | HL only | [Hybrid models](notes/hybrid-models.md), [Latent space](notes/latent-space.md) | [Hybrid trade-offs](notes/challenge-hybrid-tradeoffs.md) | [Model comparison table](notes/diagrams.md#model-comparison-revision-table) |
+| [Evaluating generative AI models](#evaluating-generative-ai-models) | SL + HL | [Ethics and training](notes/ethics-and-training.md) (training stability), [Conditioning image generation](notes/conditioning-image-generation.md) (consistency) | — | [Model comparison table](notes/diagrams.md#model-comparison-revision-table) |
+| [Ethical and legal considerations](#ethical-and-legal-considerations-) | SL + HL | [Ethics and training](notes/ethics-and-training.md) | [Dataset ethics](notes/challenge-dataset-ethics.md) | — |
+| [Challenges faced](#challenges-faced-as-framed-by-the-booklet) | SL + HL (first two), HL only (last two) | — | All four pages above | [Essay technique](notes/exam-prep.md#long-essay-questions-6-marks-sl--12-marks-hl) |
+
+## Revision and exam tools
+
+| Page | What's in it | When to use it |
+|---|---|---|
+| [Glossary](notes/glossary.md) | Every case-study term, SL + HL first, then HL only | Any time you meet an unfamiliar word |
+| [Diagrams](notes/diagrams.md) | Redrawn booklet figures, a five-model comparison table, a conditional vs. unconditional chart | Learning the models; drawing a diagram in an answer |
+| [Exam prep](notes/exam-prep.md) | How Paper 1 uses the case study, command terms, essay technique, cause→effect chains, self-test checklist | Before starting practice |
+| [Essay evidence cheat sheet](notes/essay-evidence-cheat-sheet.md) | Every figure and named study from the four challenge pages, with what each proves | Final essay revision |
+| [Worked essay answers](notes/worked-essay-answers.md) | One model 6- or 12-mark answer per challenge, split by mark allocation | After drafting your own answer |
+| [Practice questions](notes/practice-questions.md) | Short questions (SL + HL, HL only) and essay questions | Attempt cold, under time |
+| [Practice mark scheme](notes/practice-mark-scheme.md) | Marking points for the practice questions | Only after attempting them |
