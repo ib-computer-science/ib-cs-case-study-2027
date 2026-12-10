@@ -17,6 +17,92 @@ digital media. They compare
 (HL), each offering unique capabilities in
 [image generation](notes/glossary.md#image-generation).
 
+## Start here
+
+This page has two halves: a map of the whole repo (the next four
+sections), then the case-study summary itself, from
+[Level notes](#level-notes) down.
+
+| You see | It leads to |
+|---|---|
+| A linked term in the summary | That term's definition in the [glossary](notes/glossary.md) |
+| 📄 after a heading or term | A one-page concept deep dive, or an essay challenge page |
+| (HL only) | Not examinable at SL — SL students can skip it |
+
+Suggested study path:
+
+1. Read the summary sections below, top to bottom.
+2. Open a 📄 concept page wherever a topic needs more than the summary
+   gives (see the [topic map](#topic-map)).
+3. Learn the vocabulary and figures: [glossary](notes/glossary.md) and
+   [diagrams](notes/diagrams.md).
+4. Prepare for the long essay: the four challenge pages, then the
+   [evidence cheat sheet](notes/essay-evidence-cheat-sheet.md) and the
+   [worked essay answers](notes/worked-essay-answers.md).
+5. Test yourself: [practice questions](notes/practice-questions.md) cold,
+   then the [mark scheme](notes/practice-mark-scheme.md), then the
+   [self-test checklist](notes/exam-prep.md#self-test-checklist).
+
+## Mind map
+
+How the case study's topics connect. Orange boxes are HL only; + marks a
+strength, − a weakness.
+
+```mermaid
+flowchart TB
+    root(("Generative AI<br>for image creation"))
+
+    root --> IG["Image generation techniques"]
+    IG --> IGd["Text-to-image<br>Conditional: class labels, sketches,<br>segmentation maps (image-to-image)<br>Unconditional"]
+
+    root --> DM["Diffusion models"]
+    DM --> DMd["Noise injection, then iterative<br>denoising by a CNN (DDPM)<br>+ photorealistic<br>− many steps, high compute cost"]
+
+    root --> GAN["GANs"]
+    GAN --> GANd["Generator vs. discriminator<br>(adversarial dynamic)<br>+ sharp images, fast generation<br>− unstable training, mode collapse"]
+
+    root --> HY["Hybrid models"]
+    HY --> HYd["VAEs: latent space<br>Flow-based: reversible mapping<br>Combine to balance strengths"]
+
+    root --> EV["Evaluation criteria"]
+    EV --> EVd["Output quality, efficiency,<br>training stability, flexibility<br>and scalability, consistency"]
+
+    root --> ET["Ethics and law"]
+    ET --> ETd["Dataset curation and IP<br>Bias mitigation<br>AI disclosure"]
+
+    root --> CH["Essay challenges"]
+    CH --> CHd["Diffusion cost<br>Dataset ethics<br>GAN balance (HL)<br>Hybrid trade-offs (HL)"]
+
+    classDef hl fill:#fde2c8,stroke:#c46a1a,color:#000
+    class GAN,GANd,HY,HYd hl
+```
+
+## Topic map
+
+Every summary section, with the pages that go deeper on it.
+
+| Summary section | Level | Concept pages 📄 | Essay challenge page | Also see |
+|---|---|---|---|---|
+| [Image generation techniques](#image-generation-techniques-) | SL + HL | [Conditioning image generation](notes/conditioning-image-generation.md), [Segmentation maps](notes/segmentation-maps.md) | — | [Conditional vs. unconditional chart](notes/diagrams.md#conditional-vs-unconditional-generation-quick-reference) |
+| [Diffusion models](#diffusion-models-sl--hl-) | SL + HL | [Diffusion models](notes/diffusion-models.md), [Convolutional neural networks](notes/convolutional-neural-networks.md) | [Diffusion cost](notes/challenge-diffusion-cost.md) | [Figure 1](notes/diagrams.md#figure-1--diffusion-model-denoising-process) |
+| [GANs](#generative-adversarial-networks--gans-hl-only-lines-4859-) | HL only | [GAN mechanics](notes/gan-mechanics.md) | [GAN balance](notes/challenge-gan-balance.md) | [Figure 2](notes/diagrams.md#figure-2--gan-architecture) |
+| [Hybrid models](#hybrid-models-hl-only-lines-6075-) (VAEs, flow-based) | HL only | [Hybrid models](notes/hybrid-models.md), [Latent space](notes/latent-space.md) | [Hybrid trade-offs](notes/challenge-hybrid-tradeoffs.md) | [Model comparison table](notes/diagrams.md#model-comparison-revision-table) |
+| [Evaluating generative AI models](#evaluating-generative-ai-models) | SL + HL | [Ethics and training](notes/ethics-and-training.md) (training stability), [Conditioning image generation](notes/conditioning-image-generation.md) (consistency) | — | [Model comparison table](notes/diagrams.md#model-comparison-revision-table) |
+| [Ethical and legal considerations](#ethical-and-legal-considerations-) | SL + HL | [Ethics and training](notes/ethics-and-training.md) | [Dataset ethics](notes/challenge-dataset-ethics.md) | — |
+| [Challenges faced](#challenges-faced-as-framed-by-the-booklet) | SL + HL (first two), HL only (last two) | — | All four pages above | [Essay technique](notes/exam-prep.md#long-essay-questions-6-marks-sl--12-marks-hl) |
+
+## Revision and exam tools
+
+| Page | What's in it | When to use it |
+|---|---|---|
+| [Glossary](notes/glossary.md) | Every case-study term, SL + HL first, then HL only | Any time you meet an unfamiliar word |
+| [Diagrams](notes/diagrams.md) | Redrawn booklet figures, a five-model comparison table, a conditional vs. unconditional chart | Learning the models; drawing a diagram in an answer |
+| [Exam prep](notes/exam-prep.md) | How Paper 1 uses the case study, command terms, essay technique, cause→effect chains, self-test checklist | Before starting practice |
+| [Essay evidence cheat sheet](notes/essay-evidence-cheat-sheet.md) | Every figure and named study from the four challenge pages, with what each proves | Final essay revision |
+| [Worked essay answers](notes/worked-essay-answers.md) | One model 6- or 12-mark answer per challenge, split by mark allocation | After drafting your own answer |
+| [Practice questions](notes/practice-questions.md) | Short questions (SL + HL, HL only) and essay questions | Attempt cold, under time |
+| [Practice mark scheme](notes/practice-mark-scheme.md) | Marking points for the practice questions | Only after attempting them |
+
 ## Level notes
 
 - SL: everything except GANs and hybrid models.
