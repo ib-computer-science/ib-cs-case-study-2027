@@ -21,9 +21,9 @@ digital media. They compare
 
 This page has three parts: a quick orientation (this section plus the
 [mind map](#mind-map)), the case-study summary itself from
-[Level notes](#level-notes) down, then two reference tables — the
-[topic map](#topic-map) and [revision and exam tools](#revision-and-exam-tools)
-— at the very end.
+[Image generation techniques](#image-generation-techniques-) down, then
+two reference tables — the [topic map](#topic-map) and
+[revision and exam tools](#revision-and-exam-tools) — at the very end.
 
 | You see | It leads to |
 |---|---|
@@ -78,15 +78,6 @@ flowchart TB
     classDef hl fill:#fde2c8,stroke:#c46a1a,color:#000
     class GAN,GANd,HY,HYd hl
 ```
-
-## Level notes
-
-- SL: everything except GANs and hybrid models.
-- HL: all sections, with GANs, VAEs, flow-based models and hybrid models
-  as the deep-focus topics (VAEs/flow-based only need broad understanding).
-- Unless marked (HL only) below, a section is examinable at both SL and HL.
-- Terms are linked to their definition at first mention; see the
-  [full glossary](notes/glossary.md) for the complete list.
 
 ## Image generation techniques [📄](notes/conditioning-image-generation.md)
 
